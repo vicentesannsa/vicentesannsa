@@ -6,7 +6,6 @@
 
 Santiago de Chile
 
-[![Email](https://img.shields.io/badge/Email-vicentesan155%40gmail.com-informational?style=flat-square&logo=gmail&logoColor=white&color=333333)](mailto:vicentesan155@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-vicente--carre%C3%B1o--escobar-informational?style=flat-square&logo=linkedin&logoColor=white&color=0A66C2)](https://linkedin.com/in/vicente-carreño-escobar)
 [![GitHub](https://img.shields.io/badge/GitHub-vicentesannsa-informational?style=flat-square&logo=github&logoColor=white&color=181717)](https://github.com/vicentesannsa)
 
